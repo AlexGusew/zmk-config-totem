@@ -1,0 +1,12 @@
+# Firmware build matrix for GitHub Actions.
+# Left half is the central (talks to the computer) and carries ZMK Studio
+# over both Bluetooth and USB. Right half is a plain peripheral.
+include:
+  - board: seeeduino_xiao_ble
+    shield: totem_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+  - board: seeeduino_xiao_ble
+    shield: totem_right
+  - board: seeeduino_xiao_ble
+    shield: settings_reset
