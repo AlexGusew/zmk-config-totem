@@ -5,8 +5,11 @@ ZMK firmware for a [TOTEM](https://github.com/GEIGEIGEIST/TOTEM) 38-key split ke
 
 - **Keymap:** recreates the [Mechboards stock layout](https://guides-mechboards.gitbook.io/guides/getting-started/totem):
   QWERTY with home-row mods, and BASE / NAVI / SYM / ADJ layers.
-- **ZMK Studio:** enabled on the left (central) half over Bluetooth and USB.
-  Unlock it by holding SPACE + ENTER (ADJ layer) and tapping the outer far-left key.
+- **ZMK Studio:** enabled on the left (central) half over Bluetooth and USB, with no unlock step.
+- **Changes from Mechboards stock:** regular digits (no Num Lock needed), vim arrows on
+  hold-ENTER + H J K L, extra symbols on SYM (` ~ _ | *), SUPER on the outer left thumb,
+  Esc on the outer left key, ' on the outer right key, "timeless" home-row mods,
+  both batteries reported, and deep sleep after 15 min idle.
 - **ZMK version:** pinned to `v0.3`.
 
 ## Editing
@@ -32,7 +35,7 @@ ZMK firmware for a [TOTEM](https://github.com/GEIGEIGEIST/TOTEM) 38-key split ke
  ADJ layer (hold SPACE + ENTER)
    Q  sys_reset      W  BT clear       E  output toggle (USB/BLE)
    A  bootloader     S  BT next        X  BT previous
-   outer-left        Studio unlock
+   outer-left        Studio unlock (not needed: locking is disabled)
 ```
 
 ## Credits
