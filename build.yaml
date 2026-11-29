@@ -5,7 +5,8 @@ include:
   - board: seeeduino_xiao_ble
     shield: totem_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    # Studio without the unlock key step
+    cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
   - board: seeeduino_xiao_ble
     shield: totem_right
   - board: seeeduino_xiao_ble
