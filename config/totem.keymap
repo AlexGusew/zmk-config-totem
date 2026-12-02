@@ -84,16 +84,16 @@
             bindings = <
                 &kp Q        &kp W        &kp E         &kp R         &kp T           &kp Y        &kp U         &kp I         &kp O        &kp P
                 &hml LGUI A  &hml LALT S  &hml LCTRL D  &hml LSHFT F   &kp G           &kp H        &hmr RSHFT J  &hmr RCTRL K  &hmr RALT L  &hmr RGUI SEMI
-    &kp ESC     &kp Z        &kp X        &kp C         &kp V         &kp B           &kp N        &kp M         &kp COMMA     &kp DOT      &kp FSLH     &kp SQT
-                                          &kp LGUI      &kp TAB       &lt NAV SPACE   &lt SYM RET  &kp BSPC      &kp BSPC
+    &none       &kp Z        &kp X        &kp C         &kp V         &kp B           &kp N        &kp M         &kp COMMA     &kp DOT      &kp FSLH     &kp SQT
+                                          &kp LGUI      &kp TAB       &lt NAV SPACE   &lt SYM SPACE &kp BSPC     &kp RET
             >;
         };
 
         nav_layer {
             display-name = "NAVI";
             bindings = <
-                &kp ESC      &bt BT_CLR   &kp UP        &kp EQUAL     &kp LBRC        &kp RBRC     &kp N7        &kp N8        &kp N9       &kp PLUS
-                &kp LSHFT    &kp LEFT     &kp DOWN      &kp RIGHT     &kp LBKT        &kp RBKT     &kp N4        &kp N5        &kp N6       &kp MINUS
+                &kp ESC      &none        &none         &kp EQUAL     &kp LBRC        &kp RBRC     &kp N7        &kp N8        &kp N9       &kp PLUS
+                &kp LSHFT    &none        &none         &none         &kp LBKT        &kp RBKT     &kp N4        &kp N5        &kp N6       &kp MINUS
     &trans      &kp DEL      &kp PG_UP    &kp CAPS      &kp PG_DN     &kp LPAR        &kp RPAR     &kp N1        &kp N2        &kp N3       &kp STAR        &trans
                                           &trans        &trans        &trans          &mo ADJ      &kp N0        &trans
             >;
